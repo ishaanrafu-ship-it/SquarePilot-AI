@@ -1,0 +1,10 @@
+{
+  "name": "SquarePilot AI",
+  "short_name": "SquarePilot",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101722",
+  "theme_color": "#101722",
+  "description": "Private mobile Binance Square automation dashboard",
+  "icons": []
+}
